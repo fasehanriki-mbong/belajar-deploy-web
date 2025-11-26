@@ -1,5 +1,5 @@
 # Use official nginx image as base
-FROM nginx:alpine
+FROM nginx
 
 # Copy custom nginx configuration
 COPY nginx.conf /etc/nginx/nginx.conf

@@ -1,0 +1,12 @@
+name: my-app-77
+version: 1.0.0
+description: My awesome application
+container:
+  image: nginx
+  port: 80
+resources:
+  cpu: 500m
+  memory: 512Mi
+  replicas: 1
+
+domain: my-app-77.deployaja.id
