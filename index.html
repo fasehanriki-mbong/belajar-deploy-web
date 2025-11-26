@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Ungu Tua - Tailwind CSS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'deep-purple': {
+                            50: '#faf5ff',
+                            100: '#f3e8ff',
+                            200: '#e9d5ff',
+                            300: '#d8b4fe',
+                            400: '#c084fc',
+                            500: '#a855f7',
+                            600: '#9333ea',
+                            700: '#7c3aed',
+                            800: '#6b21a8',
+                            900: '#581c87',
+                            950: '#3b0764',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-deep-purple-950 text-white min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-deep-purple-900 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-4">
+                    <h1 class="text-2xl font-bold text-deep-purple-200">PurpleSite</h1>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-deep-purple-100 hover:text-white transition duration-300">Beranda</a>
+                    <a href="#" class="text-deep-purple-100 hover:text-white transition duration-300">Tentang</a>
+                    <a href="#" class="text-deep-purple-100 hover:text-white transition duration-300">Layanan</a>
+                    <a href="#" class="text-deep-purple-100 hover:text-white transition duration-300">Kontak</a>
+                </div>
+                <button class="md:hidden text-deep-purple-100">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-deep-purple-900 to-deep-purple-950 py-20">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 text-white">
+                Selamat Datang di 
+                <span class="text-deep-purple-300">Website Ungu</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-deep-purple-200 mb-8 max-w-3xl mx-auto">
+                Website elegan dengan tema warna ungu tua yang dibuat menggunakan Tailwind CSS
+            </p>
+            <div class="space-x-4">
+                <button class="bg-deep-purple-600 hover:bg-deep-purple-700 text-white px-8 py-3 rounded-lg font-semibold transition duration-300 transform hover:scale-105">
+                    Get Started
+                </button>
+                <button class="border-2 border-deep-purple-400 text-deep-purple-300 hover:bg-deep-purple-400 hover:text-white px-8 py-3 rounded-lg font-semibold transition duration-300">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-deep-purple-900">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-16 text-white">Fitur Unggulan</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-deep-purple-800 p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-deep-purple-600 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-white">Cepat</h3>
+                    <p class="text-deep-purple-200">Website dengan performa optimal dan loading time yang sangat cepat.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-deep-purple-800 p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-deep-purple-600 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-white">Aman</h3>
+                    <p class="text-deep-purple-200">Keamanan terjamin dengan sistem proteksi yang lengkap.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-deep-purple-800 p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-deep-purple-600 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-white">Responsif</h3>
+                    <p class="text-deep-purple-200">Tampilan yang optimal di semua perangkat dan ukuran layar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-deep-purple-950">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-deep-purple-300 mb-2">10K+</div>
+                    <div class="text-deep-purple-200">Pengguna</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-deep-purple-300 mb-2">99%</div>
+                    <div class="text-deep-purple-200">Uptime</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-deep-purple-300 mb-2">24/7</div>
+                    <div class="text-deep-purple-200">Support</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-deep-purple-300 mb-2">5★</div>
+                    <div class="text-deep-purple-200">Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-deep-purple-900 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-4">PurpleSite</h3>
+                    <p class="text-deep-purple-200">Website elegan dengan tema ungu tua yang modern dan profesional.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Tautan Cepat</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-deep-purple-200 hover:text-white transition duration-300">Beranda</a></li>
+                        <li><a href="#" class="text-deep-purple-200 hover:text-white transition duration-300">Tentang</a></li>
+                        <li><a href="#" class="text-deep-purple-200 hover:text-white transition duration-300">Layanan</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Dukungan</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-deep-purple-200 hover:text-white transition duration-300">Bantuan</a></li>
+                        <li><a href="#" class="text-deep-purple-200 hover:text-white transition duration-300">Kontak</a></li>
+                        <li><a href="#" class="text-deep-purple-200 hover:text-white transition duration-300">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Kontak</h4>
+                    <p class="text-deep-purple-200">email@example.com</p>
+                    <p class="text-deep-purple-200">+62 812 3456 7890</p>
+                </div>
+            </div>
+            <div class="border-t border-deep-purple-700 mt-8 pt-8 text-center">
+                <p class="text-deep-purple-300">&copy; 2024 PurpleSite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
